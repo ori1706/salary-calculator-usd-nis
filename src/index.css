@@ -1,0 +1,68 @@
+:root {
+  --text: #475569;
+  --text-h: #0f172a;
+  --text-muted: #64748b;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-text: #1d4ed8;
+  --accent-border: rgba(37, 99, 235, 0.45);
+  --accent-ring: rgba(37, 99, 235, 0.16);
+  --error-bg: #fef2f2;
+  --error-text: #b91c1c;
+  --shadow-soft:
+    0 1px 2px rgba(15, 23, 42, 0.05),
+    0 4px 24px rgba(15, 23, 42, 0.06);
+
+  --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #94a3b8;
+    --text-h: #f1f5f9;
+    --text-muted: #778596;
+    --bg: #0f1419;
+    --surface: #151b24;
+    --surface-2: #1c2533;
+    --border: #2d3848;
+    --accent: #60a5fa;
+    --accent-text: #93c5fd;
+    --accent-border: rgba(96, 165, 250, 0.45);
+    --accent-ring: rgba(96, 165, 250, 0.14);
+    --error-bg: #3f1e1e;
+    --error-text: #fca5a5;
+    --shadow-soft:
+      0 1px 2px rgba(0, 0, 0, 0.35),
+      0 6px 28px rgba(0, 0, 0, 0.35);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  min-height: 100svh;
+}
